@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Quiet Stacks</title>
+<meta name="theme-color" content="#141311">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Quiet Stacks">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar">
+  <b>Quiet Stacks</b>
+  <span><b id="score">0</b>/<span id="total">1500</span> (<span id="pct">0%</span>)</span>
+  <span id="collCount" title="Marcapáginas coleccionados">🔖 0</span>
+  <div id="progress"><div id="progressFill"></div></div>
+  <span id="saved">guardado</span>
+  <button id="musicBtn">Música</button>
+  <button id="guideBtn">Más</button>
+  <button id="installBtn" class="hidden">📲 Instalar</button>
+  <button id="zoomOut">−</button>
+  <button id="zoomIn">+</button>
+  <button onclick="resetCamera()">Ver todo</button>
+  <button onclick="newGame()">Reiniciar</button>
+</div>
+<div id="view">
+  <canvas id="game"></canvas>
+  <div id="banner" class="hidden"></div>
+  <div id="info" class="hidden">
+    <div id="iName"></div>
+    <div id="iNum"></div>
+    <div id="iCat"></div>
+    <div id="iLore"></div>
+    <div id="iHint">Doble toque: ir a su estantería</div>
+  </div>
+  <div id="guide" class="hidden">
+    <div id="guideHead">
+      <button id="tabGuide" class="tab on">Guía</button>
+      <button id="tabColl" class="tab">Colección</button>
+      <button id="tabAch" class="tab">Logros</button>
+      <button id="onlyUnlockedBtn" class="tab">Solo desbloqueados</button>
+      <input id="guideSearch" type="text" placeholder="Buscar... ej: pociones">
+      <button id="guideClose">✕</button>
+    </div>
+    <div id="guideBody">
+      <div id="mapWrap">
+        <canvas id="minimap"></canvas>
+        <div id="mapLabel">Mapa</div>
+        <div id="mapHint">Tocá una sala para ir</div>
+      </div>
+      <div id="guideList"></div>
+      <div id="collList" class="hidden"></div>
+      <div id="achList" class="hidden"></div>
+    </div>
+  </div>
+  <div id="win" class="hidden">
+    <h2>Todo en su lugar</h2>
+    <p id="winText"></p>
+    <button onclick="newGame()">Empezar de nuevo</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

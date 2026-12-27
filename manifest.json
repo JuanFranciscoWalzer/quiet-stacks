@@ -1,0 +1,17 @@
+{
+  "name": "Quiet Stacks",
+  "short_name": "Quiet Stacks",
+  "description": "Ordená 1500 libros en su lugar exacto, tranqui.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141311",
+  "theme_color": "#141311",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
